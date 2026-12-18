@@ -26,7 +26,7 @@ Tenho interesse em desenvolvimento full stack, aplicações mobile, arquitetura 
 ### Linguagens de programação
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,c" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,c" />
 </p>
 
 ### Front-end e Mobile
