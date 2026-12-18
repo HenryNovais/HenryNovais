@@ -1,28 +1,81 @@
-### Olá, eu sou Henry!
-Sou estudante de Ciência da Computação (UFAL) e técnico em Informática para Internet (SENAI).
 
-- 🔭 Atualmente envolvido no projeto PET-Saúde UFAL (GAT 8)
-- 🌱 Estudando: Desenvolvimeto WEB e Banco de dados
-- 💼 Buscando oportunidades de estágio em desenvolvimento Web ou Banco de dados
-- ⚡ Fun fact: Amo resolver desafios de CTF e explorar novas linguagens!
+<h1 align="center">Olá, eu sou Henry Calmon! 👋</h1>
 
-### 💻 Tecnologias que uso
+<p align="center">
+  <strong>Desenvolvimento de Software • Ciência da Computação</strong>
+</p>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40px"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40px"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40px"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40px"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40px"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40px"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40px"/>
+<p align="center">
+  Construindo soluções, resolvendo problemas e aprendendo continuamente.
+</p>
 
+---
 
+## 👨‍💻 Sobre mim
 
-Sou desenvolvedor Web com experiência em HTML, CSS, JavaScript e Python, além de conhecimentos em testes automatizados com Cypress, bancos de dados MySQL e versionamento com Git. Trabalho com metodologias ágeis, como Scrum e Kanban, e atualmente estou aprofundando meus estudos em Java para ampliar minha atuação no back-end.
+Sou estudante de Ciência da Computação na Universidade Federal de Alagoas (UFAL) e técnico em Informática para Internet pelo SENAI.
 
-Tenho uma grande paixão por tecnologia e estou sempre em busca de evolução.
-Levo comigo um lema que reflete minha atitude diante dos desafios:
-"Se eu não souber algo hoje, me dê alguns dias… e eu aprendo."
-Essa é a mentalidade que me guia todos os dias no meu desenvolvimento pessoal e profissional.
+Atualmente, atuo na área de desenvolvimento de software no SENAI, contribuindo para a manutenção e evolução de sistemas.
 
-📫 Contato: henryncalmon05@gmail.com | [LinkedIn](https://www.linkedin.com/in/henry-novais-calmon-06422424b)
-)
+Também integro o projeto PET-Saúde UFAL (GAT 8), que envolve tecnologia aplicada à saúde mental.
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HenryNovais&show_icons=true&theme=dracula&hide=prs,issues)](https://github.com/anuraghazra/github-readme-stats)
+Tenho interesse em desenvolvimento full stack, aplicações mobile, arquitetura de software e segurança da informação, buscando evoluir constantemente minhas habilidades técnicas e profissionais.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HenryNovais&layout=compact&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens de programação
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,c" />
+</p>
+
+### Front-end e Mobile
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,angular,html,css" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/expo/expo-original.svg" width="48" title="Expo" />
+</p>
+
+### Back-end e Banco de Dados
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,flask,mysql" />
+</p>
+
+### Ferramentas e Versionamento
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+## 🚀 Foco atual
+
+- Desenvolvimento de aplicações web e mobile;
+- Desenvolvimento e integração de APIs REST;
+- Autenticação, autorização e segurança;
+- Arquitetura e boas práticas de software;
+- Manutenção e evolução de sistemas profissionais.
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=HenryNovais&show_icons=true&theme=github_dark&hide_border=true&hide=prs,issues"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenryNovais&layout=compact&theme=github_dark&hide_border=true"/>
+</div>
+
+## 🌐 Conecte-se comigo
+
+<p>
+  <a href="https://www.linkedin.com/in/henry-novais-calmon-06422424b">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:henryncalmon05@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Se eu não souber algo hoje, me dê alguns dias… e eu aprendo."</i>
+</p>
