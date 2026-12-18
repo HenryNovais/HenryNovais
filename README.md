@@ -33,7 +33,6 @@ Tenho interesse em desenvolvimento full stack, aplicações mobile, arquitetura 
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,angular,html,css" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/expo/expo-original.svg" width="48" title="Expo" />
 </p>
 
 ### Back-end e Banco de Dados
