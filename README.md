@@ -28,8 +28,9 @@ Busco transformar conhecimento em soluções eficientes, mantendo o compromisso 
 - **LCCV/UFAL — Software Developer**  
   Desenvolvedor e bolsista no Projeto CAESAR, patrocinado pela Petrobras, atuando no desenvolvimento e manutenção de soluções de software voltadas às áreas de dados, processamento e qualidade, utilizando tecnologias como JavaScript e AngularJS.
 
-- **PET-Saúde UFAL — Bolsista (GAT 8)**  
-  Participação no desenvolvimento de soluções tecnológicas voltadas à saúde mental e à saúde digital.
+- **PET-Saúde Digital UFAL — Bolsista (GAT 8)**  
+    • Desenvolvimento e implantação de um aplicativo focado em promover a articulação e a atuação interprofissional no cuidado compartilhado à saúde mental.
+    • Gerenciamento e codificação de ambas as pontas da aplicação (bases de código do Frontend e do Backend).
 
 
 ## 🛠️ Tecnologias e ferramentas
