@@ -11,15 +11,26 @@
 
 ---
 
+
 ## 👨‍💻 Sobre mim
 
-Sou estudante de Ciência da Computação na Universidade Federal de Alagoas (UFAL) e técnico em Informática para Internet pelo SENAI.
+Sou desenvolvedor de software, estudante de Ciência da Computação na Universidade Federal de Alagoas (UFAL) e técnico em Informática para Internet pelo SENAI.
 
-Atualmente, atuo na área de desenvolvimento de software no SENAI, contribuindo para a manutenção e evolução de sistemas.
+Atuo no desenvolvimento e manutenção de sistemas, com interesse em engenharia de software, desenvolvimento full stack, aplicações mobile, arquitetura de software e segurança da informação.
 
-Também integro o projeto PET-Saúde UFAL (GAT 8), que envolve tecnologia aplicada à saúde mental.
+Busco transformar conhecimento em soluções eficientes, mantendo o compromisso com a qualidade de código e o aprendizado contínuo.
 
-Tenho interesse em desenvolvimento full stack, aplicações mobile, arquitetura de software e segurança da informação, buscando evoluir constantemente minhas habilidades técnicas e profissionais.
+## 💼 Experiência profissional
+
+- **SENAI — Desenvolvimento de Software**  
+  Desenvolvimento, manutenção e evolução de sistemas, com atuação em soluções tecnológicas web e mobile.
+
+- **LCCV/UFAL — Software Developer**  
+  Desenvolvedor e bolsista no Projeto CAESAR, patrocinado pela Petrobras, atuando no desenvolvimento e manutenção de soluções de software voltadas às áreas de dados, processamento e qualidade, utilizando tecnologias como JavaScript e AngularJS.
+
+- **PET-Saúde UFAL — Bolsista (GAT 8)**  
+  Participação no desenvolvimento de soluções tecnológicas voltadas à saúde mental e à saúde digital.
+
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -33,6 +44,7 @@ Tenho interesse em desenvolvimento full stack, aplicações mobile, arquitetura 
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,angular,html,css" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="48" title="AngularJS"/>
 </p>
 
 ### Back-end e Banco de Dados
